@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Curso preparatório interativo para Químico — UFPE 2026, Edital 12/2026.">
+  <title>Laboratório da Aprovação — Químico UFPE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn" id="menuBtn" aria-label="Abrir menu">☰</button>
+    <a class="brand" href="#dashboard"><span class="brand-mark">Q</span><span>Laboratório da <b>Aprovação</b></span></a>
+    <div class="exam-countdown"><span>PROVA</span><strong id="countdown">24 JAN 2027</strong></div>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="candidate-card"><span class="eyebrow">TRILHA ATIVA</span><strong>Químico · Classe E</strong><small>UFPE · Edital 12/2026 · FADE</small></div>
+    <nav id="nav">
+      <a href="#dashboard" data-route="dashboard">⌂ <span>Visão geral</span></a>
+      <a href="#plano" data-route="plano">◷ <span>Plano de estudos</span></a>
+      <a href="#edital" data-route="edital">☷ <span>Edital verticalizado</span></a>
+      <div class="nav-label">CURSO</div>
+      <div id="moduleNav"></div>
+      <div class="nav-label">TREINO</div>
+      <a href="#questoes" data-route="questoes">✓ <span>Banco de questões</span></a>
+      <a href="#simulado" data-route="simulado">◎ <span>Simulado geral</span></a>
+    </nav>
+  </aside>
+
+  <main id="app" tabindex="-1"></main>
+
+  <template id="dashboardTemplate">
+    <section class="hero">
+      <div><span class="eyebrow">PREPARAÇÃO DE ALTA PERFORMANCE</span><h1>Ciência, método<br>e <em>aprovação.</em></h1><p>Uma preparação verticalizada pelo edital, desenhada para transformar 4–6 horas diárias em domínio mensurável.</p><button class="primary" data-go="plano">Começar o plano de hoje →</button></div>
+      <div class="molecule" aria-hidden="true"><span></span><i></i><b></b><em></em></div>
+    </section>
+    <section class="stats" id="stats"></section>
+    <section class="grid two"><article class="panel"><div class="panel-head"><div><span class="eyebrow">PRÓXIMA AÇÃO</span><h2>Continue de onde parou</h2></div></div><div id="continueCard"></div></article><article class="panel"><div class="panel-head"><div><span class="eyebrow">PESO DA PROVA</span><h2>Estratégia por matéria</h2></div></div><div id="weightChart"></div></article></section>
+    <section class="panel notice"><span>Fonte primária</span><p>Curso construído a partir da leitura do Diário Oficial da União, Edital UFPE nº 12, de 29/07/2026. Questões autorais inspiradas no formato de múltipla escolha da FADE; não são reproduções de plataformas comerciais.</p></section>
+  </template>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
